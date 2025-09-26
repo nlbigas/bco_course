@@ -1,0 +1,16 @@
+id	disease
+GSM34379	normal_donor
+GSM34383	normal_donor
+GSM34385	normal_donor
+GSM34388	normal_donor
+GSM34391	normal_donor
+GSM34393	osteoarthritis
+GSM34394	osteoarthritis
+GSM34395	osteoarthritis
+GSM34396	osteoarthritis
+GSM34397	osteoarthritis
+GSM34398	rheumatoid_arthritis
+GSM34399	rheumatoid_arthritis
+GSM34400	rheumatoid_arthritis
+GSM34401	rheumatoid_arthritis
+GSM34402	rheumatoid_arthritis
